@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="{{CSP}}">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>tat: {{TITLE}}</title>
+<style>{{CSS}}</style>
+</head>
+<body>
+<header class="top">
+  <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+  <div class="brand">tat <span class="sub">traffic analysis</span></div>
+  <div class="file" id="file"></div>
+</header>
+<nav class="tabs" id="tabs"></nav>
+<div class="chips" id="chips"></div>
+<main id="main"></main>
+<aside class="drawer" id="drawer" hidden>
+  <div class="drawer-head"><span id="drawer-title"></span><button class="x" id="drawer-close" title="Close" aria-label="Close">&times;</button></div>
+  <div class="drawer-body" id="drawer-body"></div>
+</aside>
+<footer class="foot" id="foot"></footer>
+<script type="application/json" id="tat-data">{{DATA}}</script>
+<script>{{JS}}</script>
+</body>
+</html>
