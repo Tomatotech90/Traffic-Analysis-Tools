@@ -1,0 +1,14 @@
+.DS_Store
+
+# local output that must never be shipped
+dist/
+/tat
+/tat-ai
+*.pcap
+*.pcapng
+!samples/*.pcap
+!samples/*.pcapng
+*.html
+!internal/report/assets/page.html
+tat-files-*/
+internal/ai/model/minilm-f32.tatm
